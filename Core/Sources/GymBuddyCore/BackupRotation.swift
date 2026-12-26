@@ -9,9 +9,9 @@ import Foundation
 /// - In iCloud: one file per day, overwritten by each change that day; the
 ///   last `cloudDays` days are kept.
 public enum BackupRotation {
-    public static let perDay = 20
+    public static let perDay = 5
     public static let days = 7
-    public static let cloudDays = 30
+    public static let cloudDays = 7
     static let prefix = "GymBuddy-"
     static let suffix = ".sqlite"
 

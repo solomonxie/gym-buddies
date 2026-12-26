@@ -13,8 +13,8 @@ final class BackupRotationTests: XCTestCase {
         XCTAssertEqual(BackupRotation.cloudName(at: noon), BackupRotation.cloudName(at: noon.addingTimeInterval(3600)))
     }
 
-    func testKeepsTheNewestTwentyOfToday() {
-        let names = (0..<25).map { BackupRotation.localName(at: noon.addingTimeInterval(Double($0) * 60)) }
+    func testKeepsTheNewestFiveOfToday() {
+        let names = (0..<10).map { BackupRotation.localName(at: noon.addingTimeInterval(Double($0) * 60)) }
         let expired = BackupRotation.localExpired(names, now: noon.addingTimeInterval(3600))
         XCTAssertEqual(expired, Array(names.prefix(5)).sorted())
     }
@@ -35,8 +35,8 @@ final class BackupRotationTests: XCTestCase {
         XCTAssertTrue(BackupRotation.localExpired(names, now: noon).isEmpty)
     }
 
-    func testCloudKeepsThirtyDays() {
-        let names = (0..<35).map { day in
+    func testCloudKeepsSevenDays() {
+        let names = (0..<12).map { day in
             BackupRotation.cloudName(at: calendar.date(byAdding: .day, value: -day, to: noon)!)
         }
         XCTAssertEqual(BackupRotation.cloudExpired(names, now: noon).count, 5)
