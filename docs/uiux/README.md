@@ -21,6 +21,7 @@ level up in [`../UIUX_DESIGN.md`](../UIUX_DESIGN.md).
 | [`gyms.md`](gyms.md) | Gyms: open now, gym editor |
 | [`logs.md`](logs.md) | Progress: stats, history, session log, per-exercise trend |
 | [`settings.md`](settings.md) | settings and its children |
+| [`privacy-welcome.html`](privacy-welcome.html) | first-launch privacy sheet |
 | [`components.md`](components.md) | reused parts, all variants |
 
 ## Glyphs used here

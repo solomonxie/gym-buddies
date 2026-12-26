@@ -32,6 +32,10 @@ is no account, no sync, and no ad preferences to bury anything under.
   Last export           21 Sep 2026 · 84 KB
   (     Export…     )  (     Import…     )
  ──────────────────────────────────────────
+  Privacy                        ← reopens the first-launch sheet
+  Source code                    ← GitHub, in the browser
+  Gym Buddies is open source.
+ ──────────────────────────────────────────
   About                                   ›
   Gym Buddies 1.0 (1) · no ads, no account,
   nothing leaves this phone unless you
@@ -39,6 +43,12 @@ is no account, no sync, and no ad preferences to bury anything under.
 ```
 
 Reached from: the Settings row at the bottom of Train
+
+## Privacy sheet
+
+Drawn in [`privacy-welcome.html`](privacy-welcome.html). Shown once per
+install on first launch (not in Demo mode); `Got it` or swipe-down both count.
+Reopened from the `Privacy` row.
 
 ## The ⓘ popovers
 
@@ -185,6 +195,7 @@ mid-session
 | `Export…` | tap | writes the SQLite file, then `[ share sheet ]` |
 | `Import…` | tap | `[ document picker ]` → confirm → reload |
 | `Exercises` / `Sessions logged` | tap | pushes Exercises / Progress; `Workouts` is a count only — Train is one back-swipe away |
+| `Privacy` / `Source code` | tap | privacy sheet / repo in the browser |
 | `About` | tap | version, the not-a-coach note, illustrations, licences |
 
 ## Copy

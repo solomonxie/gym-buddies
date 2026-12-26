@@ -17,6 +17,7 @@ gestures, in-place pickers, and the ⓘ rule.
 | Gyms · Gym editor | pushed from Train, pushed page | [`uiux/gyms.md`](uiux/gyms.md) |
 | Progress · Session log · Trend | pushed from Train, pushed pages | [`uiux/logs.md`](uiux/logs.md) |
 | Settings · About | pushed from Train's bottom row, pushed page | [`uiux/settings.md`](uiux/settings.md) |
+| Privacy | sheet: first launch, Settings row | [`uiux/privacy-welcome.html`](uiux/privacy-welcome.html) |
 | Components | reused parts | [`uiux/components.md`](uiux/components.md) |
 
 No tabs. Train is the one root: start a workout, glance at progress, and

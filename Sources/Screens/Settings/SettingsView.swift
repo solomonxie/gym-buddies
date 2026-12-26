@@ -12,6 +12,7 @@ struct SettingsView: View {
     @State private var importing = false
     @State private var incoming: (url: URL, summary: BackupSummary)?
     @State private var failure: String?
+    @State private var showingPrivacy = false
 
     enum RestKind { case sets, exercises }
 
@@ -29,6 +30,7 @@ struct SettingsView: View {
             if !model.isDemo { backups }
             data
             demo
+            privacy
             Section {
                 NavigationLink("About") { AboutView() }
             } footer: {
@@ -36,6 +38,7 @@ struct SettingsView: View {
             }
         }
         .navigationTitle("Settings")
+        .sheet(isPresented: $showingPrivacy) { PrivacyNote() }
         .task(id: scenePhase) { notificationsDenied = await RestAlerts.isDenied() }
         .confirmationDialog(
             "Show weights in \(pendingUnit == .kilograms ? "kilograms" : "pounds")?",
@@ -238,6 +241,19 @@ struct SettingsView: View {
             Text(model.isDemo
                  ? "Showing sample workouts, gyms and ten weeks of history. Your own data is kept apart, untouched, and back when this is off."
                  : "Try the app with sample workouts and history. Your own data is kept apart and never touched.")
+        }
+    }
+
+    private var privacy: some View {
+        Section {
+            Button { showingPrivacy = true } label: {
+                Label("Privacy", systemImage: "lock")
+            }
+            Link(destination: PrivacyNote.sourceURL) {
+                Label("Source code", systemImage: "chevron.left.forwardslash.chevron.right")
+            }
+        } footer: {
+            Text("Gym Buddies is open source.")
         }
     }
 

@@ -21,6 +21,7 @@
 		4BE455096972D7FF0EFCB109 /* SetButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08C89083E80083D279F0C53 /* SetButton.swift */; };
 		51FD2B630BBE5C4000014226 /* RestAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DCA31A53E6AC74DD7A52B90 /* RestAlerts.swift */; };
 		55E05B388DFFA6EA9515F37B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEBF094C7BF3F7FE8471CA5F /* RootView.swift */; };
+		62A4AD25CAF1C8B96A0BA826 /* PrivacyNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99E5467328CBAC05D67CB106 /* PrivacyNote.swift */; };
 		6BAD8BF7A6C1878F25FBF183 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F70F22C705AC3AEE0396BEB /* ExerciseDetailView.swift */; };
 		73C0BADC74A09FFE0F9B573B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 63DA659787C7916CB9733FF8 /* Assets.xcassets */; };
 		7AEE118A42B241325D129901 /* GymBuddyCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2438A680B935E54B7B79BBD6 /* GymBuddyCore */; };
@@ -69,6 +70,7 @@
 		7E2DD9784BF56220ACBCAF1F /* WorkoutDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailView.swift; sourceTree = "<group>"; };
 		87273A894518E6106FC54498 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		8D3EE2CD7C74FA16EF888723 /* GymBuddy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GymBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		99E5467328CBAC05D67CB106 /* PrivacyNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyNote.swift; sourceTree = "<group>"; };
 		9EF7C40188750DBBD1797CEC /* GymEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymEditorView.swift; sourceTree = "<group>"; };
 		AB8591C623230C8F4C7240E0 /* GymsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymsView.swift; sourceTree = "<group>"; };
 		ADEFF87FA456166911857115 /* TrendChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendChart.swift; sourceTree = "<group>"; };
@@ -151,6 +153,7 @@
 			children = (
 				4D84581F0271150C7D6FC578 /* Components.swift */,
 				534F2B05E6AB5A755A7DA715 /* MuscleMap.swift */,
+				99E5467328CBAC05D67CB106 /* PrivacyNote.swift */,
 				F1927A9D967CED48ABF2B592 /* Routes.swift */,
 				ADEFF87FA456166911857115 /* TrendChart.swift */,
 			);
@@ -365,6 +368,7 @@
 				C97D0843A8885D1380D9B13B /* MiniSessionBar.swift in Sources */,
 				1695EE55CC17F57FEA4172FD /* MuscleMap.swift in Sources */,
 				9A3E00C16ACFAF66AD337F7D /* NewWorkoutSheet.swift in Sources */,
+				62A4AD25CAF1C8B96A0BA826 /* PrivacyNote.swift in Sources */,
 				51FD2B630BBE5C4000014226 /* RestAlerts.swift in Sources */,
 				55E05B388DFFA6EA9515F37B /* RootView.swift in Sources */,
 				E9D31D641FA3DDF71BAA28C5 /* Routes.swift in Sources */,

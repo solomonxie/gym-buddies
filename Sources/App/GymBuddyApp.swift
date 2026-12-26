@@ -17,6 +17,7 @@ struct GymBuddyApp: App {
                     DatabaseErrorView(message: error)
                 } else {
                     RootView()
+                        .privacyNoteOnFirstLaunch()
                 }
             }
             .environment(model)
